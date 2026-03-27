@@ -1,0 +1,14 @@
+[theme]
+# The main accent color (Lavender)
+primaryColor = "#C3B1E1" 
+
+# The main background color (Pure Black)
+backgroundColor = "#000000" 
+
+# The background color for the sidebar and input boxes (Slightly lighter dark for contrast)
+secondaryBackgroundColor = "#111111" 
+
+# The text color (Pure White)
+textColor = "#FFFFFF" 
+
+font = "sans serif"
